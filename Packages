@@ -1,3 +1,20 @@
+Package: com.tubeyou.ios
+Name: TubeYou
+Depends: mobilesubstrate
+Description: TubeYou: снег, гирлянда и блокировка рекламы для YouTube на iOS
+Maintainer: Tube-YouOfficial
+Author: Tube-YouOfficial
+Section: Tweaks
+Architecture: iphoneos-arm
+Version: 1.0.0-beta
+Installed-Size: 76
+Filename: ./pool/TubeYou-rootful.deb
+Size: 7514
+MD5sum: 8b7265fcd62dffeb27a97fabaa80ac10
+SHA1: ec738bb7c8d34fedb9205e2a1d3846e14562a009
+SHA256: 927720e126d4041d375457a7eaaa4839dc4993607d84e0e9eb7f4cd0e3f82ae4
+SHA512: bedad2859a2531949ae523493e2ba731cba5f091f2acb5699a6f33e62616160610bf6466b5176477a17f46611d5a54860267a78f1691282ad92cf6cd43e37311
+
 Package: adv-cmds
 Priority: important
 Section: Administration
